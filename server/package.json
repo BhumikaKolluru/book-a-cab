@@ -1,0 +1,23 @@
+{
+  "name": "cab-booking-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.3",
+    "dotenv": "^16.4.1",
+    "express": "^4.21.1",
+    "helmet": "^8.0.1",
+    "jsonwebtoken": "^9.0.1",
+    "mongoose": "^8.9.1",
+    "morgan": "^1.10.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
